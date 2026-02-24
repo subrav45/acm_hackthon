@@ -1,0 +1,14 @@
+[
+  { "building_id": "B101", "zone": "Residential", "risk_score": 78 },
+  { "building_id": "B102", "zone": "Residential", "risk_score": 12 },
+  { "building_id": "B103", "zone": "Commercial", "risk_score": 45 },
+  { "building_id": "B104", "zone": "Residential", "risk_score": 66 },
+  { "building_id": "B105", "zone": "Residential", "risk_score": 89 },
+  { "building_id": "B106", "zone": "Industrial", "risk_score": 34 },
+  { "building_id": "B107", "zone": "Residential", "risk_score": 92 },
+  { "building_id": "B108", "zone": "Commercial", "risk_score": 51 },
+  { "building_id": "B109", "zone": "Residential", "risk_score": 73 },
+  { "building_id": "B110", "zone": "Residential", "risk_score": 28 },
+  { "building_id": "B111", "zone": "Residential", "risk_score": 64 },
+  { "building_id": "B112", "zone": "Commercial", "risk_score": 39 }
+]
